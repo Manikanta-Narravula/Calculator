@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            color:red;
+        }
+        section{
+            height:50px;
+        }
+        .but{
+            display:inline;
+
+            gap: 10px;
+        }
+        h2{
+            color:blueviolet;
+        }
+        body{
+            background-color: aqua;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <section>
+            <h1>Manikanta Create this Calculator:</h1>
+        </section>
+    </header>
+    <main>
+        <section>
+         <input type="number" id="num1" placeholder="Enter a number" style="background-color:gold;">
+         <br>
+         <br>
+         <input type="number" id="num2" placeholder="Enter a number" style="background-color:gold;">
+        </section>
+         <section class="but">
+            <br>
+            <br>
+            <button onclick="add()" style="margin: 20px; height:40px; width:40px; background-color:blue; color:white;  cursor:pointer;">+</button>
+            <button onclick="sub()" style="margin: 20px; height:40px; width:40px; background-color:blue; color:white;  cursor:pointer;">-</button>
+            <button onclick="mul()" style="margin: 20px; height:40px; width:40px; background-color:blue; color:white;  cursor:pointer;">×</button>
+            <button onclick="div()" style="margin: 20px; height:40px; width:40px; background-color:blue; color:white;  cursor:pointer;">÷</button>
+         </section>
+         
+         <section>
+                <h2 id="result">Result:</h2>
+        </section>
+         <script src="script.js"></script>
+    </main>
+    <footer>
+    <section style="color: red;">
+     Thank you for visiting my calculator page. I hope you find it useful for your calculations. If you have any feedback or suggestions, please feel free to reach out to me. Happy calculating!
+    </section>
+    </footer>
+</body>
+</html>
